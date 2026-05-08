@@ -320,3 +320,12 @@ Traders who:
 >> outperform those driven by emotion.
 
 ---
+##  Data Source
+
+Datasets are not included in this repository due to size limitations.
+
+You can access them here:
+
+- Fear & Greed Index: https://drive.google.com/file/d/1PgQC0tO8XN-wqkNyghWc_-mnrYv_nhSf/view?usp=sharing
+- Trading Data: https://drive.google.com/file/d/1PgQC0tO8XN-wqkNyghWc_-mnrYv_nhSf/view?usp=sharing
+--
